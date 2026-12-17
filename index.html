@@ -305,10 +305,14 @@
   .shot-frame { min-width: 0; }
   .shot-img {
     display: block; width: 100%; height: auto;
-    border-radius: 6px;
-    border: 1px solid var(--line-strong);
-    background: #14161b;
-    box-shadow: 0 22px 48px -24px rgba(19, 32, 43, 0.28);
+    border-radius: 10px;
+    overflow: hidden;
+    background: transparent;
+    box-shadow: 0 22px 48px -24px rgba(19, 32, 43, 0.26);
+  }
+  video.shot-img {
+    aspect-ratio: 1050 / 736;
+    object-fit: cover;
   }
   .shot-meta {
     display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap;
@@ -576,9 +580,9 @@
     </div>
 
     <div class="shot-frame">
-      <video class="shot-img" autoplay loop muted playsinline preload="metadata" poster="img/processx-1.2.6.jpg" width="1200" height="784" aria-label="14-second silent demo of ProcessX: throttling a runaway 236% CPU worker with 1-click PRIO_DARWIN_BG Slow down, then opening Disk, Swap and VM Diagnostics and Emergency Disk Cleanup.">
+      <video class="shot-img" autoplay loop muted playsinline preload="metadata" poster="img/processx-1.2.6.jpg" width="1050" height="736" aria-label="14-second silent demo of ProcessX: throttling a runaway 236% CPU worker with 1-click PRIO_DARWIN_BG Slow down, then opening Disk, Swap and VM Diagnostics and Emergency Disk Cleanup.">
         <source src="img/processx-demo.mp4" type="video/mp4">
-        <img class="shot-img" src="img/processx-demo.gif" width="960" height="627" alt="ProcessX 14-second silent demo">
+        <img class="shot-img" src="img/processx-demo.gif" width="840" height="589" alt="ProcessX 14-second silent demo">
       </video>
       <div class="shot-meta">
         <span>ProcessX 1.2.12 on macOS · App groups, 1-click <span class="mono">PRIO_DARWIN_BG</span>, Disk &amp; Swap Diagnostics</span>
